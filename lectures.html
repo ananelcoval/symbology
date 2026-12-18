@@ -23,35 +23,41 @@
     <main class="lectures">
         <h1>Лекции</h1>
 
-        <section class="main-course">
-            <h2>Основной курс</h2>
+        <div class="course-mirrors">
 
-            <!-- Зеркала блоков основного курса -->
-        </section>
+            <!-- Основной курс -->
 
-        <section class="special-courses">
-            <h2>Спецкурсы</h2>
+            <a class="course-mirror"
+               href="courses/main/index.html"
+               aria-label="Основной курс">
 
-            <div class="course-mirrors">
+                <img class="course-mirror__image"
+                     src="assets/images/blocks/mirrors/main.png"
+                     alt="">
 
-                <a class="course-mirror"
-                   href="courses/language-of-flowers/index.html"
-                   aria-label="Язык цветов">
+                <span class="course-mirror__title">
+                    Основной курс
+                </span>
 
-                    <img class="course-mirror__image"
-                         src="assets/images/blocks/mirrors/language-of-flowers.png"
-                         alt="">
+            </a>
 
-                    <span class="course-mirror__title">
-                        Язык цветов
-                    </span>
+            <!-- Язык цветов -->
 
-                </a>
+            <a class="course-mirror"
+               href="courses/language-of-flowers/index.html"
+               aria-label="Язык цветов">
 
-                <!-- Будущие зеркала спецкурсов -->
+                <img class="course-mirror__image"
+                     src="assets/images/blocks/mirrors/language-of-flowers.png"
+                     alt="">
 
-            </div>
-        </section>
+                <span class="course-mirror__title">
+                    Язык цветов
+                </span>
+
+            </a>
+
+        </div>
     </main>
 
     <footer class="site-footer">
