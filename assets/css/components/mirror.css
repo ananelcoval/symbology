@@ -1,30 +1,46 @@
 /* Symbology — Course mirrors */
 
+/* Layout */
+
+.course-mirrors {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: clamp(20px, 5vw, 64px);
+    padding: 40px 20px;
+}
+
+/* Mirror */
+
 .course-mirror {
     position: relative;
     display: block;
-    width: 100%;
-    max-width: 280px;
+    flex: 0 1 auto;
+    min-width: 0;
     text-decoration: none;
     isolation: isolate;
 }
 
 .course-mirror__image {
     display: block;
-    width: 100%;
-    height: auto;
+    width: auto;
+    height: clamp(120px, 38vw, 380px);
+    max-width: 100%;
+    object-fit: contain;
 }
+
+/* Inscription */
 
 .course-mirror__title {
     position: absolute;
     top: 50%;
     left: 50%;
-    width: 52%;
+    width: 54%;
     transform: translate(-50%, -50%);
 
     text-align: center;
     font-family: Georgia, serif;
-    font-size: clamp(16px, 2.2vw, 27px);
+    font-size: clamp(12px, 2.2vw, 27px);
     font-weight: 400;
     line-height: 1.2;
     letter-spacing: 0.025em;
@@ -43,7 +59,7 @@
 /* Reveal */
 
 .course-mirror:hover .course-mirror__title,
-.course-mirror:focus .course-mirror__title {
+.course-mirror:focus-visible .course-mirror__title {
     opacity: 1;
     filter: blur(0);
 }
