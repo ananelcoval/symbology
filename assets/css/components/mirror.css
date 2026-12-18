@@ -1,0 +1,66 @@
+/* Symbology — Course mirrors */
+
+.course-mirror {
+    position: relative;
+    display: block;
+    width: 100%;
+    max-width: 280px;
+    text-decoration: none;
+    isolation: isolate;
+}
+
+.course-mirror__image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.course-mirror__title {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 52%;
+    transform: translate(-50%, -50%);
+
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: clamp(16px, 2.2vw, 27px);
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: 0.025em;
+
+    color: #694c49;
+    text-shadow: 0 1px 1px #fff8ed;
+    mix-blend-mode: multiply;
+
+    opacity: 0;
+    filter: blur(5px);
+    transition: opacity 0.9s ease, filter 0.9s ease;
+
+    pointer-events: none;
+}
+
+/* Reveal */
+
+.course-mirror:hover .course-mirror__title,
+.course-mirror:focus .course-mirror__title {
+    opacity: 1;
+    filter: blur(0);
+}
+
+/* Touch devices */
+
+@media (hover: none) {
+    .course-mirror__title {
+        opacity: 1;
+        filter: none;
+    }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .course-mirror__title {
+        transition: none;
+    }
+}
