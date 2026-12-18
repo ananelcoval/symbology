@@ -80,3 +80,10 @@
         transition: none;
     }
 }
+
+/* Main course mirror — size adjustment */
+
+.course-mirror[href="courses/main/index.html"]
+.course-mirror__image {
+    scale: 0.85;
+}
