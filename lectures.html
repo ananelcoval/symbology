@@ -4,11 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Лекции — Симвология</title>
+
     <link rel="stylesheet" href="assets/css/main.css">
+    <link rel="stylesheet" href="assets/css/components/mirror.css">
+
     <script type="module" src="assets/js/main.js"></script>
 </head>
 <body>
-    <header class="site-header">
+    <header class="site-header" data-header>
         <nav aria-label="Основная навигация">
             <a href="index.html">Главная</a>
             <a href="rules.html">Правила</a>
@@ -22,20 +25,32 @@
 
         <section class="main-course">
             <h2>Основной курс</h2>
-            <!-- Список лекций основного курса -->
+
+            <!-- Зеркала блоков основного курса -->
         </section>
 
         <section class="special-courses">
             <h2>Спецкурсы</h2>
 
-            <article class="course">
-                <h3>Язык цветов</h3>
-                <!-- Обложка спецкурса -->
-                <!-- Описание спецкурса -->
-                <!-- Список лекций -->
-            </article>
+            <div class="course-mirrors">
 
-            <!-- Будущие спецкурсы -->
+                <a class="course-mirror"
+                   href="courses/language-of-flowers/index.html"
+                   aria-label="Язык цветов">
+
+                    <img class="course-mirror__image"
+                         src="assets/images/blocks/mirrors/language-of-flowers.png"
+                         alt="">
+
+                    <span class="course-mirror__title">
+                        Язык цветов
+                    </span>
+
+                </a>
+
+                <!-- Будущие зеркала спецкурсов -->
+
+            </div>
         </section>
     </main>
 
