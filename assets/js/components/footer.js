@@ -1,5 +1,7 @@
 /* Symbology — Footer */
 
+const root = new URL('../../../', import.meta.url);
+
 const items = [
     {
         label: 'Журнал предмета',
@@ -31,10 +33,39 @@ const items = [
     }
 ];
 
-export function initFooter() {
-    const footer = document.querySelector('.site-footer');
+function initStyles() {
+    const href = new URL(
+        'assets/css/components/footer.css',
+        root
+    ).href;
 
-    if (!footer) return;
+    const connected = [...document.querySelectorAll(
+        'link[rel="stylesheet"]'
+    )].some(link => link.href === href);
+
+    if (connected) return;
+
+    const stylesheet = document.createElement('link');
+    stylesheet.rel = 'stylesheet';
+    stylesheet.href = href;
+
+    document.head.appendChild(stylesheet);
+}
+
+export function initFooter() {
+    initStyles();
+
+    let footer = document.querySelector(
+        '[data-footer], .site-footer, body > footer'
+    );
+
+    if (!footer) {
+        footer = document.createElement('footer');
+        document.body.appendChild(footer);
+    }
+
+    footer.classList.add('site-footer');
+    footer.setAttribute('data-footer', '');
 
     const nav = document.createElement('nav');
     nav.className = 'footer-nav';
@@ -70,8 +101,8 @@ export function initFooter() {
                     : 'footer-chair__ring';
 
                 image.src = new URL(
-                    '../../images/icons/' + file,
-                    import.meta.url
+                    'assets/images/icons/' + file,
+                    root
                 ).href;
 
                 image.alt = '';
