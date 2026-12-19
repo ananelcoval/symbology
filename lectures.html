@@ -7,6 +7,7 @@
 
     <link rel="stylesheet" href="assets/css/main.css">
     <link rel="stylesheet" href="assets/css/components/mirror.css">
+    <link rel="stylesheet" href="assets/css/pages/lectures.css">
 
     <script type="module" src="assets/js/main.js"></script>
 </head>
@@ -21,47 +22,74 @@
     </header>
 
     <main class="lectures">
-        <h1>Лекции</h1>
+
+        <h1 class="lectures__heading">Лекции</h1>
 
         <div class="course-mirrors">
 
             <!-- Основной курс -->
 
-            <a class="course-mirror"
-               href="courses/main/index.html"
-               aria-label="Основной курс">
+            <div class="course-slot course-slot--main">
 
-                <img class="course-mirror__image"
-                     src="assets/images/blocks/mirrors/main.webp"
-                     alt="">
+                <a class="course-mirror"
+                   href="courses/main/index.html"
+                   aria-label="Основной курс">
 
-                <span class="course-mirror__title">
-                    Основной<br>курс
-                </span>
+                    <img class="course-mirror__image"
+                         src="assets/images/blocks/mirrors/main.png"
+                         alt="">
 
-            </a>
+                    <span class="course-mirror__title">
+                        Основной<br>курс
+                    </span>
+
+                </a>
+
+            </div>
 
             <!-- Язык цветов -->
 
-            <a class="course-mirror"
-               href="courses/language-of-flowers/index.html"
-               aria-label="Язык цветов">
+            <div class="course-slot">
 
-                <img class="course-mirror__image"
-                     src="assets/images/blocks/mirrors/language-of-flowers.webp"
-                     alt="">
+                <a class="course-mirror"
+                   href="courses/language-of-flowers/index.html"
+                   aria-label="Язык цветов">
 
-                <span class="course-mirror__title">
-                    Язык цветов
-                </span>
+                    <img class="course-mirror__image"
+                         src="assets/images/blocks/mirrors/language-of-flowers.png"
+                         alt="">
 
-            </a>
+                    <span class="course-mirror__title">
+                        Язык<br>цветов
+                    </span>
+
+                </a>
+
+                <span class="course-slot__caption">Спецкурс</span>
+
+            </div>
+
+            <!-- Будущий спецкурс -->
+
+            <div class="course-slot">
+
+                <div class="course-future-wrapper">
+
+                    <div class="course-future">
+                        <span>Будущий<br>спецкурс</span>
+                    </div>
+
+                </div>
+
+            </div>
 
         </div>
+
     </main>
 
     <footer class="site-footer">
-        <!-- Подвал сайта -->
+        <!-- Будущий подвал -->
     </footer>
+
 </body>
 </html>
