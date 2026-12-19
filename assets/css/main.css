@@ -73,11 +73,11 @@ button, input, textarea, select {
     outline-offset: 4px;
 }
 
-/* Lectures — Twilight lagoon */
+/* Lectures — Pensieve Ripples */
 
 body:has(main.lectures) {
     background-color: #222530;
-    background-image: url("../images/backgrounds/twilight-lagoon.webp");
+    background-image: url("../images/backgrounds/pensieve-ripples.webp");
     background-position: center;
     background-size: cover;
     background-attachment: fixed;
