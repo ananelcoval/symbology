@@ -23,7 +23,7 @@
 .footer-nav {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
-    align-items: start;
+    align-items: center;
     gap: 24px;
     max-width: 1120px;
     margin: 0 auto;
@@ -56,6 +56,29 @@
     line-height: 1.4;
 }
 
+/* Department emblem */
+
+.footer-chair {
+    justify-content: center;
+    padding: 0;
+}
+
+.footer-chair__image {
+    display: block;
+    width: 120px;
+    height: 120px;
+    object-fit: contain;
+    transition: filter .4s ease;
+}
+
+.footer-chair:hover .footer-chair__image,
+.footer-chair:focus-visible .footer-chair__image {
+    filter: brightness(1.2)
+            drop-shadow(0 0 8px rgba(234, 213, 180, .3));
+}
+
+/* Interactions */
+
 .site-footer a.footer-link:hover,
 .site-footer a.footer-link:focus-visible {
     color: var(--footer-hover);
@@ -71,20 +94,23 @@
     cursor: default;
 }
 
+/* Responsive */
+
 @media (max-width: 700px) {
     .footer-nav {
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 24px;
     }
 
-    .footer-link:last-child {
+    .footer-chair {
         grid-column: 1 / -1;
     }
 }
 
 @media (prefers-reduced-motion: reduce) {
     .footer-link,
-    .footer-icon {
+    .footer-icon,
+    .footer-chair__image {
         transition: none;
     }
 }
