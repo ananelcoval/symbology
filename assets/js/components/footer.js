@@ -12,9 +12,12 @@ const items = [
         url: null
     },
     {
-        label: 'Кафедра',
-        icon: null,
-        url: null
+        label: 'Кафедра практической магии',
+        image: new URL(
+            '../../images/icons/practical-magic.svg',
+            import.meta.url
+        ).href,
+        url: 'https://dhog.org/chairs/1'
     },
     {
         label: 'Отправить домашнее задание',
@@ -50,19 +53,30 @@ export function initFooter() {
             element.setAttribute('aria-disabled', 'true');
         }
 
-        const icon = document.createElement('span');
-        icon.className = 'footer-icon';
-        icon.setAttribute('aria-hidden', 'true');
+        if (item.image) {
+            element.classList.add('footer-chair');
+            element.setAttribute('aria-label', item.label);
+            element.title = item.label;
 
-        if (item.icon !== null) {
+            const image = document.createElement('img');
+            image.className = 'footer-chair__image';
+            image.src = item.image;
+            image.alt = '';
+
+            element.appendChild(image);
+        } else {
+            const icon = document.createElement('span');
+            icon.className = 'footer-icon';
+            icon.setAttribute('aria-hidden', 'true');
             icon.textContent = String.fromCodePoint(item.icon);
+
+            const label = document.createElement('span');
+            label.className = 'footer-label';
+            label.textContent = item.label;
+
+            element.append(icon, label);
         }
 
-        const label = document.createElement('span');
-        label.className = 'footer-label';
-        label.textContent = item.label;
-
-        element.append(icon, label);
         nav.appendChild(element);
     });
 
