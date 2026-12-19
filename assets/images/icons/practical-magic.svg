@@ -15,4 +15,27 @@
     <text fill="#c8b5a7" font-family="Georgia, serif" font-size="27" textLength="942" lengthAdjust="spacing">
         <textPath xlink:href="#seal-circle" textLength="942" lengthAdjust="spacing">ХД • КАФЕДРА ПРАКТИЧЕСКОЙ МАГИИ •&#160;</textPath>
     </text>
+    <style>
+    text {
+        transform-box: view-box;
+        transform-origin: 50% 50%;
+        animation: seal-rotation 40s linear infinite;
+    }
+
+    @keyframes seal-rotation {
+        from {
+            transform: rotate(0deg);
+        }
+
+        to {
+            transform: rotate(360deg);
+        }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        text {
+            animation: none;
+        }
+    }
+</style>
 </svg>
