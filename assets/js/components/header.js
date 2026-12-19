@@ -5,7 +5,7 @@ const root = new URL('../../../', import.meta.url);
 const items = [
     { label: 'Правила', path: 'rules.html' },
     { label: 'Лекции', path: 'lectures.html' },
-    { label: 'Дополнительные материалы', path: 'materials.html' }
+    { label: 'Материалы', path: 'materials.html' }
 ];
 
 function initStyles() {
