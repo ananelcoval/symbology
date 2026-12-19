@@ -8,8 +8,8 @@
 
 .site-footer {
     --footer-background: #262336;
-    --footer-text: #d7cbd4;
-    --footer-icon: #c8b5a7;
+    --footer-text: #a9bac6;
+    --footer-icon: #a9bac6;
     --footer-hover: #ead5b4;
     --footer-glow: rgba(234, 213, 180, .4);
 
@@ -17,20 +17,23 @@
     width: 100%;
     margin-top: auto;
     flex-shrink: 0;
-    padding: 24px 32px 12px;
+    padding: 28px 32px 20px;
+    overflow: visible;
 
     background: linear-gradient(
         180deg,
         rgba(57, 68, 100, 0) 0px,
-        rgba(48, 51, 79, .85) 20px,
-        #262336 42px,
-        #262336 100%
+        rgba(48, 51, 79, .65) 15px,
+        rgba(38, 35, 54, .94) 33px,
+        var(--footer-background) 60px
     );
 
     color: var(--footer-text);
     font-family: 'Poiret One', sans-serif;
     border: none;
 }
+
+/* Composition */
 
 .footer-nav {
     display: grid;
@@ -56,6 +59,8 @@
     transition: color .4s ease;
 }
 
+/* Icons and labels */
+
 .footer-icon {
     display: block;
     position: relative;
@@ -80,7 +85,7 @@
     transition: text-shadow .4s ease;
 }
 
-/* Department */
+/* Department emblem */
 
 .footer-chair {
     justify-content: center;
@@ -93,6 +98,7 @@
 
     width: 96px;
     height: 96px;
+    overflow: visible;
 
     transition: filter .5s ease;
 }
@@ -122,7 +128,7 @@
     transform: rotate(90deg) scale(1.18);
 }
 
-/* Shared illumination */
+/* Golden illumination */
 
 .footer-link:is(:hover, :focus-visible) {
     color: var(--footer-hover);
@@ -278,6 +284,8 @@
             rotate(30deg);
     }
 }
+
+/* Inactive links */
 
 .footer-link[aria-disabled="true"] {
     cursor: default;
