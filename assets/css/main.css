@@ -32,3 +32,70 @@ button, input, textarea, select {
     outline: 2px solid currentColor;
     outline-offset: 4px;
 }
+
+/* Lectures — Twilight lagoon */
+
+body:has(main.lectures) {
+    background-color: #214F5D;
+
+    background-image:
+        /* Procedural parchment texture */
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='paper'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.085' numOctaves='5' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23paper)' opacity='.5'/%3E%3C/svg%3E"),
+
+        /* Worn pigment */
+        radial-gradient(
+            ellipse at 18% 24%,
+            #A9BAC619,
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 78% 65%,
+            #F0AE9E12,
+            transparent 40%
+        ),
+
+        /* Harlequin pattern */
+        repeating-conic-gradient(
+            from 45deg,
+            #A9BAC610 0deg 90deg,
+            #00000012 90deg 180deg
+        ),
+
+        /* Darkened edges */
+        radial-gradient(
+            ellipse at center,
+            transparent 35%,
+            #10142180 100%
+        ),
+
+        /* Main colour transitions */
+        linear-gradient(
+            125deg,
+            #214F5D 0%,
+            #273E50 30%,
+            #49354F 65%,
+            #663A68 100%
+        );
+
+    background-size:
+        200px 200px,
+        100% 100%,
+        100% 100%,
+        140px 140px,
+        100% 100%,
+        100% 100%;
+
+    background-blend-mode:
+        soft-light,
+        normal,
+        normal,
+        normal,
+        normal,
+        normal;
+
+    color: #e7dfe9;
+}
+
+body:has(main.lectures) .site-header a {
+    color: #A9BAC6;
+}
