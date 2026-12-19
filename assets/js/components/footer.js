@@ -13,10 +13,10 @@ const items = [
     },
     {
         label: 'Кафедра практической магии',
-        image: new URL(
-            '../../images/icons/practical-magic.svg',
-            import.meta.url
-        ).href,
+        layers: [
+            'practical-magic-wand.svg',
+            'practical-magic-ring.svg'
+        ],
         url: 'https://dhog.org/chairs/1'
     },
     {
@@ -53,17 +53,34 @@ export function initFooter() {
             element.setAttribute('aria-disabled', 'true');
         }
 
-        if (item.image) {
+        if (item.layers) {
             element.classList.add('footer-chair');
             element.setAttribute('aria-label', item.label);
             element.title = item.label;
 
-            const image = document.createElement('img');
-            image.className = 'footer-chair__image';
-            image.src = item.image;
-            image.alt = '';
+            const seal = document.createElement('span');
+            seal.className = 'footer-chair__image';
+            seal.setAttribute('aria-hidden', 'true');
 
-            element.appendChild(image);
+            item.layers.forEach((file, index) => {
+                const image = document.createElement('img');
+
+                image.className = index === 0
+                    ? 'footer-chair__wand'
+                    : 'footer-chair__ring';
+
+                image.src = new URL(
+                    '../../images/icons/' + file,
+                    import.meta.url
+                ).href;
+
+                image.alt = '';
+
+                seal.appendChild(image);
+            });
+
+            element.appendChild(seal);
+
         } else {
             const icon = document.createElement('span');
             icon.className = 'footer-icon';
