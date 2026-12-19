@@ -19,15 +19,17 @@
     width: 100%;
     margin-top: auto;
     flex-shrink: 0;
-    padding: 28px 32px 20px;
+
+    padding: 42px 32px 24px;
     overflow: visible;
 
     background: linear-gradient(
-        180deg,
-        rgba(57, 68, 100, 0) 0px,
-        rgba(48, 51, 79, .65) 15px,
-        rgba(38, 35, 54, .94) 33px,
-        var(--footer-background) 60px
+        0deg,
+        var(--footer-background) 0%,
+        var(--footer-background) calc(100% - 60px),
+        rgba(38, 35, 54, .94) calc(100% - 33px),
+        rgba(48, 51, 79, .65) calc(100% - 15px),
+        rgba(57, 68, 100, 0) 100%
     );
 
     color: var(--footer-text);
@@ -35,7 +37,7 @@
     border: none;
 }
 
-/* Straight indigo edge */
+/* Indigo edge */
 
 .site-footer::before {
     content: '';
@@ -45,10 +47,9 @@
     left: 0;
 
     width: 100%;
-    height: 3px;
+    height: 1px;
 
-    background: rgba(48, 51, 79, .85);
-
+    background: rgba(48, 51, 79, .35);
     pointer-events: none;
 }
 
