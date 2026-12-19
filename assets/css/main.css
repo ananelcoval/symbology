@@ -1,3 +1,43 @@
+/* Typography */
+
+@font-face {
+    font-family: 'Kudry Weird';
+    src: url('../fonts/kudry_weird-headline.woff2') format('woff2');
+    font-weight: 400;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Poiret One';
+    src: url('../fonts/PoiretOne-Regular.ttf') format('truetype');
+    font-weight: 400;
+    font-display: swap;
+}
+
+:root {
+    --font-heading: 'Kudry Weird', Georgia, serif;
+    --font-decorative: 'Poiret One', sans-serif;
+}
+
+/* Lectures typography */
+
+body:has(main.lectures) {
+    font-family: var(--font-decorative);
+}
+
+body:has(main.lectures) h1,
+body:has(main.lectures) .course-mirror__title {
+    font-family: var(--font-heading);
+    font-weight: 400;
+}
+
+body:has(main.lectures) h2,
+body:has(main.lectures) h3,
+body:has(main.lectures) nav {
+    font-family: var(--font-decorative);
+    font-weight: 400;
+}
+
 /* Base reset */
 
 *, *::before, *::after {
