@@ -14,7 +14,9 @@ function initStyles() {
         root
     ).href;
 
-    if (document.querySelector(`link[href="${href}"]`)) return;
+    if ([...document.styleSheets].some(sheet => sheet.href === href)) {
+        return;
+    }
 
     const stylesheet = document.createElement('link');
     stylesheet.rel = 'stylesheet';
@@ -84,16 +86,12 @@ export function initHeader() {
                                 gradientUnits="userSpaceOnUse">
 
                     <stop offset="0%"
-                          stop-color="#394464"
-                          stop-opacity="1"/>
+                          stop-color="#30334F"
+                          stop-opacity=".65"/>
 
                     <stop offset="45%"
                           stop-color="#394464"
-                          stop-opacity=".78"/>
-
-                    <stop offset="75%"
-                          stop-color="#5D6588"
-                          stop-opacity=".25"/>
+                          stop-opacity=".3"/>
 
                     <stop offset="100%"
                           stop-color="#5D6588"
@@ -106,18 +104,29 @@ export function initHeader() {
                   d="
                     M0 0
                     H1440
-                    V8
-                    C1395 5 1380 22 1320 18
-                    S1230 7 1170 12
-                    S1100 34 1035 25
-                    S970 8 900 11
-                    S820 17 760 13
-                    S680 34 610 27
-                    S545 10 480 12
-                    S395 18 335 11
-                    S270 32 205 24
-                    S135 8 80 13
-                    S25 22 0 12
+                    V3
+
+                    H1350
+                    C1300 3 1320 23 1290 23
+                    C1265 23 1280 3 1235 3
+
+                    H1080
+                    C1040 3 1055 15 1030 15
+                    C1010 15 1020 3 980 3
+
+                    H785
+                    C730 3 755 35 715 35
+                    C680 35 700 3 650 3
+
+                    H430
+                    C400 3 412 19 385 19
+                    C365 19 375 3 340 3
+
+                    H180
+                    C130 3 150 27 115 27
+                    C85 27 100 3 55 3
+
+                    H0
                     Z
                   "/>
 
