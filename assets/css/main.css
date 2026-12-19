@@ -14,6 +14,8 @@
     font-display: swap;
 }
 
+@import url('./components/footer.css');
+
 :root {
     --font-heading: 'Kudry Weird', Georgia, serif;
     --font-decorative: 'Poiret One', sans-serif;
