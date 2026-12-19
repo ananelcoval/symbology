@@ -1,5 +1,3 @@
-/* Symbology — Shared footer */
-
 @font-face {
     font-family: 'Hogwarts Icons';
     src: url('../../fonts/dhi.woff') format('woff');
@@ -16,22 +14,17 @@
 
     width: 100%;
     padding: 38px 32px;
-
     background: var(--footer-background);
     color: var(--footer-text);
-
     font-family: 'Poiret One', sans-serif;
-    border-top: 1px solid rgba(215, 203, 212, 0.12);
+    border-top: 1px solid rgba(215, 203, 212, .12);
 }
-
-/* Layout */
 
 .footer-nav {
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
     align-items: start;
     gap: 24px;
-
     max-width: 1120px;
     margin: 0 auto;
 }
@@ -41,41 +34,27 @@
     flex-direction: column;
     align-items: center;
     gap: 12px;
-
     padding: 8px 0;
-
     color: var(--footer-text);
     text-align: center;
     text-decoration: none;
-    transition: color 0.3s ease;
+    transition: color .3s ease;
 }
-
-/* Original forum icons */
 
 .footer-icon {
     display: block;
     height: 32px;
-
     font: 30px/32px 'Hogwarts Icons';
     color: var(--footer-icon);
-
-    -webkit-text-stroke: 0.4px var(--footer-background);
     -webkit-font-smoothing: antialiased;
-
-    transition:
-        color 0.3s ease,
-        filter 0.3s ease;
+    transition: color .3s ease, filter .3s ease;
 }
-
-/* Labels */
 
 .footer-label {
     max-width: 190px;
     font-size: 17px;
     line-height: 1.4;
 }
-
-/* Interaction */
 
 .site-footer a.footer-link:hover,
 .site-footer a.footer-link:focus-visible {
@@ -85,14 +64,12 @@
 .site-footer a.footer-link:hover .footer-icon,
 .site-footer a.footer-link:focus-visible .footer-icon {
     color: var(--footer-hover);
-    filter: drop-shadow(0 0 6px rgba(234, 213, 180, 0.35));
+    filter: drop-shadow(0 0 6px rgba(234, 213, 180, .35));
 }
 
 .footer-link[aria-disabled="true"] {
     cursor: default;
 }
-
-/* Responsive */
 
 @media (max-width: 700px) {
     .footer-nav {
@@ -104,8 +81,6 @@
         grid-column: 1 / -1;
     }
 }
-
-/* Accessibility */
 
 @media (prefers-reduced-motion: reduce) {
     .footer-link,
