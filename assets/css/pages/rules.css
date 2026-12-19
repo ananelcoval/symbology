@@ -105,3 +105,55 @@
         font-size: 27px;
     }
 }
+/* Plum Harlequin — Header & Footer */
+
+.page-rules .site-header {
+    --header-base: #302638;
+
+    background: linear-gradient(
+        180deg,
+        #302638 0%,
+        rgba(48, 38, 56, .94) 45%,
+        rgba(61, 48, 72, .65) 75%,
+        rgba(80, 64, 91, 0) 100%
+    );
+}
+
+/* Straight header edge */
+
+.page-rules .header-edge {
+    display: none;
+}
+
+.page-rules .site-header::after {
+    content: '';
+    position: absolute;
+
+    bottom: 16px;
+    left: 0;
+
+    width: 100%;
+    height: 1px;
+
+    background: rgba(61, 48, 72, .35);
+    pointer-events: none;
+}
+
+/* Plum footer */
+
+.page-rules .site-footer {
+    --footer-background: #302638;
+
+    background: linear-gradient(
+        0deg,
+        var(--footer-background) 0%,
+        var(--footer-background) calc(100% - 60px),
+        rgba(48, 38, 56, .94) calc(100% - 33px),
+        rgba(61, 48, 72, .65) calc(100% - 15px),
+        rgba(80, 64, 91, 0) 100%
+    );
+}
+
+.page-rules .site-footer::before {
+    background: rgba(61, 48, 72, .35);
+}
