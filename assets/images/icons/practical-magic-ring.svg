@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="65 65 370 370">
+<defs>
+    <path id="seal-circle" d="M250 400 a150 150 0 0 1 0 -300 a150 150 0 0 1 0 300Z" transform="rotate(12 250 250)"/>
+</defs>
+<text fill="#c8b5a7" font-family="Georgia, serif" font-size="27">
+    <textPath xlink:href="#seal-circle" textLength="942" lengthAdjust="spacing">ХД • КАФЕДРА ПРАКТИЧЕСКОЙ МАГИИ •&#160;</textPath>
+</text>
+</svg>
