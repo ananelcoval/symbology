@@ -1,0 +1,151 @@
+/* Symbology — Pearl Mist */
+
+.page-materials {
+    min-height: 100vh;
+    min-height: 100dvh;
+    display: flex;
+    flex-direction: column;
+
+    background: #d4dfef
+        url('../../images/backgrounds/pearl-mist.webp')
+        center / cover no-repeat;
+
+    color: #39465f;
+}
+
+/* Composition */
+
+.materials {
+    width: min(100%, 1240px);
+    margin: 0 auto;
+    padding: 48px 48px 80px;
+    box-sizing: border-box;
+    flex: 1;
+}
+
+.materials__heading {
+    margin: 0 0 72px;
+
+    font-family: 'Kudry Weird', Georgia, serif;
+    font-size: clamp(42px, 6vw, 82px);
+    font-weight: 400;
+    line-height: 1.15;
+
+    color: #39465f;
+}
+
+/* Floating header */
+
+.page-materials .site-header {
+    --header-base: #a3b3cf;
+    --header-text: #39465f;
+    --header-hover: #80674e;
+
+    isolation: isolate;
+    background: none;
+}
+
+.page-materials .header-edge {
+    display: none;
+}
+
+.page-materials .site-header::before {
+    content: '';
+    position: absolute;
+    inset: 0 0 -10px;
+    z-index: -1;
+    pointer-events: none;
+
+    background: linear-gradient(
+        180deg,
+        #a3b3cf 0%,
+        rgba(174, 190, 215, .94) 40%,
+        rgba(187, 201, 223, .75) 75%,
+        rgba(230, 237, 248, .25) 100%
+    );
+
+    --mist-shape: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 100' preserveAspectRatio='none'%3E%3Cfilter id='soft'%3E%3CfeGaussianBlur stdDeviation='2'/%3E%3C/filter%3E%3Cpath fill='white' filter='url(%23soft)' d='M-10 -10 H1450 V96 H1350 C1300 96 1320 72 1280 72 C1240 72 1260 96 1200 96 H1060 C1010 96 1030 81 990 81 C950 81 970 96 920 96 H790 C730 96 755 65 710 65 C665 65 690 96 630 96 H435 C390 96 410 76 370 76 C330 76 350 96 300 96 H180 C125 96 150 69 105 69 C65 69 85 96 35 96 H-10 Z'/%3E%3C/svg%3E");
+
+    -webkit-mask: var(--mist-shape) center / 100% 100% no-repeat;
+    mask: var(--mist-shape) center / 100% 100% no-repeat;
+}
+
+/* Evaporating footer */
+
+.page-materials .site-footer {
+    --footer-background: #a3b3cf;
+    --footer-text: #39465f;
+    --footer-icon: #52647e;
+    --footer-hover: #80674e;
+    --footer-glow: rgba(255, 244, 218, .85);
+
+    padding-top: 46px;
+
+    background: linear-gradient(
+        0deg,
+        var(--footer-background) 0%,
+        #b5c4dc calc(100% - 80px),
+        rgba(187, 201, 223, .65) calc(100% - 40px),
+        rgba(230, 237, 248, 0) 100%
+    );
+}
+
+/* Wisps of pearl mist */
+
+.page-materials .site-footer::before {
+    top: -22px;
+    left: 0;
+
+    width: 100%;
+    height: 70px;
+
+    background:
+        radial-gradient(
+            ellipse at 12% 100%,
+            rgba(230, 237, 248, .65),
+            transparent 68%
+        ),
+        radial-gradient(
+            ellipse at 42% 100%,
+            rgba(187, 201, 223, .48),
+            transparent 72%
+        ),
+        radial-gradient(
+            ellipse at 76% 100%,
+            rgba(230, 237, 248, .55),
+            transparent 68%
+        );
+
+    filter: blur(7px);
+    pointer-events: none;
+}
+
+.page-materials .footer-nav {
+    position: relative;
+    z-index: 1;
+}
+
+/* Department seal */
+
+.page-materials .footer-chair__image {
+    filter: brightness(.55) saturate(.9);
+}
+
+.page-materials .footer-chair:is(:hover, :focus-visible)
+.footer-chair__image {
+    filter:
+        brightness(.65)
+        drop-shadow(0 0 9px var(--footer-glow));
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+    .materials {
+        padding: 36px 24px 60px;
+    }
+
+    .materials__heading {
+        margin-bottom: 48px;
+    }
+}
