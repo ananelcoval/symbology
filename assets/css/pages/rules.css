@@ -279,3 +279,239 @@
         font-size: 27px;
     }
 }
+/* Introduction — Composition */
+
+.rules__intro {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 220px;
+    align-items: center;
+    gap: clamp(32px, 6vw, 80px);
+
+    margin-bottom: 36px;
+    padding: 32px 52px;
+}
+
+/* Personal address */
+
+.rules__intro-text {
+    max-width: 650px;
+}
+
+.rules__intro-text p {
+    margin: 0;
+
+    font-family: Georgia, serif;
+    font-size: clamp(17px, 1.6vw, 21px);
+    line-height: 1.8;
+
+    color: #403448;
+}
+
+.rules__intro-text em {
+    color: #66536e;
+}
+
+/* Crystal portrait */
+
+.rules__portrait {
+    --crystal-shape: polygon(
+        13% 0,
+        87% 0,
+        100% 10%,
+        100% 90%,
+        87% 100%,
+        13% 100%,
+        0 90%,
+        0 10%
+    );
+
+    position: relative;
+
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    margin: 0;
+    padding: 4px;
+
+    box-sizing: border-box;
+    clip-path: var(--crystal-shape);
+
+    background: linear-gradient(
+        135deg,
+        #f5f2fa 0%,
+        #b5a6bf 20%,
+        #e5ddeb 40%,
+        #8d7c9c 70%,
+        #eee8f4 100%
+    );
+}
+
+/* Portrait photograph */
+
+.rules__portrait::before {
+    content: '';
+    position: absolute;
+    inset: 4px;
+
+    clip-path: var(--crystal-shape);
+
+    background-image:
+        url('../../images/blocks/rules/portrait.webp');
+
+    background-size: cover;
+    background-position: center 40%;
+    background-repeat: no-repeat;
+}
+
+/* Crystal refraction */
+
+.rules__portrait::after {
+    content: '';
+    position: absolute;
+    inset: 4px;
+
+    clip-path: var(--crystal-shape);
+
+    box-shadow:
+        inset 0 2px 5px rgba(245, 248, 255, .40),
+        inset 2px 0 4px rgba(225, 230, 248, .25),
+        inset -2px -2px 5px rgba(64, 52, 72, .20);
+
+    pointer-events: none;
+}
+
+/* Rules — Section composition */
+
+.rules__section {
+    margin-bottom: 36px;
+}
+
+.rules__section:last-child {
+    margin-bottom: 0;
+}
+
+/* Section headings */
+
+.rules__section h2 {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+
+    margin: 0 0 32px;
+
+    font-family: 'Poiret One', sans-serif;
+    font-size: clamp(30px, 3.5vw, 40px);
+    font-weight: 400;
+
+    color: #403448;
+}
+
+.rules__section h2::after {
+    content: '';
+
+    flex: 1;
+    height: 1px;
+
+    background: linear-gradient(
+        90deg,
+        rgba(112, 87, 122, .35),
+        transparent
+    );
+}
+
+/* Individual provisions */
+
+.rules__item + .rules__item {
+    margin-top: 28px;
+}
+
+.rules__item h3 {
+    margin: 0 0 8px;
+
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.4;
+
+    color: #513a55;
+}
+
+.rules__item p {
+    margin: 0;
+
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.8;
+
+    color: #352a39;
+}
+
+/* Links */
+
+.rules__item a {
+    color: #705475;
+
+    text-decoration: underline;
+    text-decoration-color: rgba(112, 84, 117, .4);
+    text-underline-offset: 4px;
+
+    transition: color .3s ease;
+}
+
+.rules__item a:hover,
+.rules__item a:focus-visible {
+    color: #936b9a;
+}
+
+/* Responsive */
+
+@media (max-width: 700px) {
+
+    .rules__intro {
+        grid-template-columns: minmax(0, 1fr) 150px;
+        gap: 24px;
+
+        padding: 26px;
+        margin-bottom: 28px;
+    }
+
+    .rules__section {
+        margin-bottom: 28px;
+    }
+
+    .rules__item h3 {
+        font-size: 18px;
+    }
+
+    .rules__item p {
+        font-size: 16px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .rules__intro {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .rules__portrait {
+        grid-row: 1;
+
+        width: 170px;
+        justify-self: center;
+    }
+
+    .rules__intro-text {
+        text-align: center;
+    }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .rules__item a {
+        transition: none;
+    }
+
+}
