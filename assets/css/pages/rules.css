@@ -8,9 +8,13 @@
     display: flex;
     flex-direction: column;
 
-    background: #292131
-        url('../../images/backgrounds/plum-harlequin.webp')
-        center / cover no-repeat;
+    background-color: #292131;
+    background-image: url('../../images/backgrounds/plum-harlequin.webp');
+
+    background-position: center top;
+    background-size: 100% auto;
+    background-repeat: repeat-y;
+    background-attachment: scroll;
 
     color: #e7dfe9;
 }
