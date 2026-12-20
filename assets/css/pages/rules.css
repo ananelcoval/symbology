@@ -26,7 +26,7 @@
 }
 
 .rules__heading {
-    margin: 0 0 72px;
+    margin: 0 0 48px;
 
     font-family: 'Kudry Weird', Georgia, serif;
     font-size: clamp(42px, 6vw, 82px);
@@ -283,28 +283,36 @@
 
 .rules__intro {
     display: grid;
-    grid-template-columns: minmax(0, 1fr) 220px;
+    grid-template-columns: minmax(0, 1fr) 150px;
     align-items: center;
-    gap: clamp(32px, 6vw, 80px);
+    gap: 40px;
 
-    margin-bottom: 36px;
-    padding: 32px 52px;
+    min-height: 0;
+    margin-bottom: 28px;
+    padding: 20px 44px;
 }
 
 /* Personal address */
 
 .rules__intro-text {
-    max-width: 650px;
+    max-width: none;
 }
 
 .rules__intro-text p {
     margin: 0;
 
     font-family: Georgia, serif;
-    font-size: clamp(17px, 1.6vw, 21px);
-    line-height: 1.8;
+    font-size: clamp(16px, 1.4vw, 19px);
+    font-weight: 400;
+    line-height: 1.7;
 
     color: #403448;
+}
+
+.rules__intro-text .rules__aside {
+    font-size: 16px;
+    font-style: italic;
+    color: #66536e;
 }
 
 .rules__intro-text em {
