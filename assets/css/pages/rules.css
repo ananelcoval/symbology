@@ -523,3 +523,212 @@
     }
 
 }
+/* Symbology — Assessment */
+
+/* Formatting placeholder */
+
+.rules__placeholder {
+    font-style: italic;
+    color: #75657c;
+}
+
+/* Assessment groups */
+
+.rules__grade-group {
+    padding: 28px 0;
+
+    border-bottom:
+        1px solid rgba(81, 58, 85, .18);
+}
+
+.rules__grade-group:first-of-type {
+    padding-top: 0;
+}
+
+.rules__grade-group h3,
+.rules__threshold h3 {
+    margin: 0 0 16px;
+
+    font-family: 'Poiret One', sans-serif;
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 1.3;
+
+    color: #403448;
+}
+
+.rules__grade-group p,
+.rules__threshold p {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.8;
+
+    color: #352a39;
+}
+
+/* Assignment composition */
+
+.rules__grade-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 28px;
+}
+
+.rules__grade-row h3,
+.rules__grade-row h4 {
+    margin-bottom: 0;
+}
+
+/* Individual assignments */
+
+.rules__assignment {
+    padding: 18px 0;
+
+    border-bottom:
+        1px solid rgba(81, 58, 85, .12);
+}
+
+.rules__assignment:last-child {
+    border-bottom: 0;
+}
+
+.rules__assignment h4 {
+    margin: 0;
+
+    font-family: Georgia, serif;
+    font-size: 19px;
+    font-weight: 600;
+
+    color: #513a55;
+}
+
+.rules__assignment p {
+    margin: 8px 0 0;
+
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Score typography */
+
+.rules__score {
+    display: flex;
+    align-items: baseline;
+    justify-content: flex-end;
+    gap: 5px;
+
+    min-width: 120px;
+
+    color: #62446b;
+    white-space: nowrap;
+}
+
+.rules__score strong {
+    font-family: 'Kudry Weird', Georgia, serif;
+    font-size: 40px;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+.rules__score span {
+    font-family: 'Poiret One', sans-serif;
+    font-size: 17px;
+}
+
+/* Volume requirements */
+
+.rules__condition {
+    margin: 20px 0;
+    padding: 16px 20px;
+
+    background: rgba(101, 75, 111, .07);
+
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-style: italic;
+    line-height: 1.6;
+
+    color: #59465f;
+}
+
+/* Minimum threshold */
+
+.rules__threshold {
+    margin-top: 28px;
+    padding: 24px;
+
+    background: rgba(101, 75, 111, .09);
+}
+
+.rules__threshold h3 {
+    margin-bottom: 10px;
+}
+
+.rules__threshold p {
+    margin: 0;
+}
+
+/* Responsive assessment */
+
+@media (max-width: 700px) {
+
+    .rules__grade-group {
+        padding: 24px 0;
+    }
+
+    .rules__grade-group h3,
+    .rules__threshold h3 {
+        font-size: 25px;
+    }
+
+    .rules__grade-row {
+        gap: 16px;
+    }
+
+    .rules__score {
+        min-width: 85px;
+    }
+
+    .rules__score strong {
+        font-size: 32px;
+    }
+
+    .rules__score span {
+        font-size: 14px;
+    }
+
+    .rules__assignment h4 {
+        font-size: 17px;
+    }
+
+    .rules__grade-group p,
+    .rules__threshold p {
+        font-size: 16px;
+    }
+
+    .rules__condition {
+        padding: 12px 16px;
+        font-size: 15px;
+    }
+
+    .rules__threshold {
+        padding: 18px;
+    }
+
+}
+
+@media (max-width: 420px) {
+
+    .rules__score {
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        min-width: 44px;
+    }
+
+    .rules__grade-row {
+        gap: 12px;
+    }
+
+}
